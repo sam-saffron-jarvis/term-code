@@ -1,0 +1,9 @@
+# Local rollout, reference material and test output
+/local.py
+/ref/
+/out/
+
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/

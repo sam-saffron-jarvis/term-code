@@ -1,0 +1,5 @@
+title: Term Code
+description: A switchable coding workspace with native threads, review, worktrees, terminal, file browser and keyboard navigation.
+format_version: 1
+css: style.css
+js: main.js
